@@ -1,17 +1,17 @@
 {
   "place": "Totnes",
   "timezone": "Europe/London",
-  "forecastTime": "2026-12-26T21:30",
-  "generatedAt": "2026-12-26T21:36:52.247Z",
+  "forecastTime": "2026-12-27T05:15",
+  "generatedAt": "2026-12-27T05:15:44.517Z",
   "sample": false,
   "tideStation": "Dartmouth",
   "tideAvailable": true,
-  "healthAvailable": true,
-  "healthFresh": true,
+  "healthAvailable": false,
+  "healthFresh": false,
   "echo": {
-    "id": "side-eye",
-    "mood": "unimpressed",
-    "label": "Sceptical side-eye"
+    "id": "waiting",
+    "mood": "questioning",
+    "label": "Still waiting for receipts"
   },
   "textRendering": "solid-coverage-v1"
 }
