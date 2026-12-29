@@ -2,16 +2,16 @@
   "place": "Totnes",
   "timezone": "Europe/London",
   "forecastTime": "2026-12-29T20:00",
-  "generatedAt": "2026-12-29T20:00:24.658Z",
+  "generatedAt": "2026-12-29T20:00:50.120Z",
   "sample": false,
   "tideStation": "Dartmouth",
   "tideAvailable": true,
-  "healthAvailable": false,
-  "healthFresh": false,
+  "healthAvailable": true,
+  "healthFresh": true,
   "echo": {
-    "id": "curious",
-    "mood": "questioning",
-    "label": "Questioning head tilt"
+    "id": "facepalm",
+    "mood": "unimpressed",
+    "label": "Spectacular disappointment"
   },
   "textRendering": "solid-coverage-v1"
 }
